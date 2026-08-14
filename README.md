@@ -30,14 +30,14 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[batimaconz.wonderchain.fun](https://batimaconz.wonderchain.fun/)** |
-| **Full URL** | `https://batimaconz.wonderchain.fun/` |
+| **Direct link** | **[batimaconz.wonderchain.fun](https://batimaconz.kolmods.com/)** |
+| **Full URL** | `https://batimaconz.kolmods.com/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 | **Install** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[batimaconz.wonderchain.fun](https://batimaconz.wonderchain.fun/)** in your browser
+1. Open **[batimaconz.wonderchain.fun](https://batimaconz.kolmods.com/)** in your browser
 2. Download the latest Windows build
 3. Run the installer **as Administrator**
 4. Launch from Start menu or tray icon
